@@ -4,7 +4,7 @@ I am a React Native Developer focused on building cross-platform mobile applicat
 
 I work with React Native, TypeScript, JavaScript, Redux, React Navigation, REST APIs, Firebase, Git, Android Studio, and Xcode. I also have experience in AI-powered mobile applications, computer vision, and mobile-based intelligent systems.
 
-## 🚀 What I Build
+## What I Build?
 
 - Cross-platform Android and iOS mobile apps
 - Authentication and user management systems
@@ -13,7 +13,7 @@ I work with React Native, TypeScript, JavaScript, Redux, React Navigation, REST 
 - AI-powered mobile experiences
 - Clean, reusable, and scalable mobile UI components
 
-## 🛠 Tech Stack
+## Tech Stack
 
 **Mobile:** React Native, Expo, React Navigation  
 **Languages:** JavaScript, TypeScript, Python  
@@ -23,7 +23,7 @@ I work with React Native, TypeScript, JavaScript, Redux, React Navigation, REST 
 **Build Tools:** Android Studio, Xcode, Play Store, App Store  
 **AI/Computer Vision:** OpenCV, PyTorch, TensorFlow
 
-## 📌 Featured Projects
+## Featured Projects
 
 ### User Auth App
 React Native authentication app with login, signup, logout, AsyncStorage persistence, Context API, and form validation.
@@ -37,7 +37,7 @@ AI-powered mobile feedback system integrating facial expression recognition for 
 ### Thailand Metaverse
 Interactive mobile/web project focused on digital experience, 3D interaction, and metaverse-style user engagement.
 
-## 📫 Contact
+## Contact
 
 - LinkedIn: https://www.linkedin.com/in/shahzad-ali-989706251
 - Email: shahzadthedevofficial@gmail.com
