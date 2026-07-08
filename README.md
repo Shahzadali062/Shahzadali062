@@ -42,4 +42,3 @@ Interactive mobile/web project focused on digital experience, 3D interaction, an
 - LinkedIn: https://www.linkedin.com/in/shahzad-ali-989706251
 - Email: shahzadthedevofficial@gmail.com
 - Location: Bangkok, Thailand
-- Open to: React Native Developer roles in Dubai, UAE and remote opportunities
